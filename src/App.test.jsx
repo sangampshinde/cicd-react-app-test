@@ -5,7 +5,7 @@ import App from './App';
 test('Check whether heading is displayed', () => {
   render(<App />);
 
-  const heading = screen.getByText('Hi I am ');
+  const heading = screen.getByText('Hi I am Sangam');
 
   expect(heading).toBeInTheDocument();
 });
