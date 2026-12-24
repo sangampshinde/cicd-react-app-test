@@ -34,4 +34,11 @@ jobs:
             - name: make react build dependancy
               run: npm run build
 
+            - name: create artifactes
+              uses: actions/upload-artifact@v4
+              with:
+                name: react-build
+                path: /dist
+                retention-days: 7
+
 
